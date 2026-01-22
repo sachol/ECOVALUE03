@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "description": "도시아재(신화부동산) 제작 - 복잡한 부동산 등기부, 건축물 대장 및 거시경제 지표를 AI로 판독하고 시각화하는 지능형 가치 판독 플랫폼",
+  "name": "EcoValue AI: 부동산 가치 판독 & 경제 마스터#3"
+}
